@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  direction: rtl;
+  text-align: right;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.logo {
+  display: block;
+  margin: 0 auto 20px;
+  width: 100px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+p {
+  text-align: center;
+  color: #555;
+}
+
+input[type="text"] {
+  width: calc(100% - 12px);
+  padding: 8px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+#result, #allResults {
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+#result {
+  background-color: #e9ecef;
+}
+
+#allResults table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#allResults th, #allResults td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+#allResults th {
+  background-color: #007bff;
+  color: #fff;
+}
+
+/* خلى زرار "عرض النتيجة" في الوسط */
+button {
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+
+  display: block;       /* خلي الزر يظهر كعنصر كتلة */
+  margin: 10px auto;    /* خلي الهامش أعلى وأسفل 10px، وجانبياً في النص */
+}
